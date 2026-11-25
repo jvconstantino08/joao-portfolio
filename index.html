@@ -1,644 +1,510 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>João Vitor Constantino</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>João Vitor Constantino — Finance, Entrepreneurship &amp; Global Mindset</title>
+<meta name="description" content="Portfolio of João Vitor Constantino, a young Brazilian entrepreneur with an interest in finance, technology and international experiences. Founder of INVISTO Global and DietHere, co-founder of CConecta.">
+<meta name="author" content="João Vitor Constantino">
+<meta name="theme-color" content="#05080e">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index, follow">
+<!--
+  SEO — when the final domain is known, add these (absolute URLs required):
+  <link rel="canonical" href="https://YOUR-DOMAIN/">
+  <link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN/">
+  <link rel="alternate" hreflang="pt-BR" href="https://YOUR-DOMAIN/?lang=pt">
+  <link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN/">
+  and change og:image / twitter:image below to https://YOUR-DOMAIN/assets/img/og-image.jpg, plus <meta property="og:url" content="https://YOUR-DOMAIN/">
+-->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="João Vitor Constantino">
+<meta property="og:title" content="João Vitor Constantino — Building Beyond Borders">
+<meta property="og:description" content="Finance. Entrepreneurship. Global Mindset. Ventures, interests and international ambitions of a young Brazilian entrepreneur.">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="João Vitor Constantino — Building Beyond Borders. Finance. Entrepreneurship. Global Mindset.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="João Vitor Constantino — Building Beyond Borders">
+<meta name="twitter:description" content="Finance. Entrepreneurship. Global Mindset.">
+<meta name="twitter:image" content="assets/img/og-image.jpg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --ink:#0b1420;
-    --ink-2:#0f1c2b;
-    --paper:#f6f4ee;
-    --text-hi:#edeff2;
-    --text-lo:#8c97ac;
-    --text-dark:#1b2430;
-    --text-dark-lo:#5c6a7d;
-    --green:#39c48f;
-    --green-dim:#1f6b52;
-    --gold:#c9a227;
-    --hairline:#1d2733;
-    --hairline-light:#e3ded0;
-  }
-  *{margin:0;padding:0;box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{
-    background:var(--ink);
-    color:var(--text-hi);
-    font-family:'Inter',sans-serif;
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-  }
-  a{color:inherit;}
-  .eyebrow{
-    font-family:'IBM Plex Mono',monospace;
-    font-size:0.72rem;
-    letter-spacing:0.18em;
-    text-transform:uppercase;
-    color:var(--green);
-    display:flex;
-    align-items:center;
-    gap:10px;
-  }
-  .eyebrow::before{
-    content:'';
-    width:18px;height:1px;
-    background:var(--green);
-    display:inline-block;
-  }
-  .wrap{
-    max-width:1080px;
-    margin:0 auto;
-    padding:0 32px;
-  }
-
-  /* ---------- HERO ---------- */
-  .hero{
-    position:relative;
-    min-height:100svh;
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    padding:120px 0 80px;
-    border-bottom:1px solid var(--hairline);
-    overflow:hidden;
-  }
-  .hero-chart{
-    position:absolute;
-    inset:0;
-    width:100%;
-    height:100%;
-    opacity:0.55;
-  }
-  .hero-chart path.line{
-    fill:none;
-    stroke:var(--green);
-    stroke-width:2;
-    stroke-linecap:round;
-    filter:drop-shadow(0 0 10px rgba(57,196,143,0.35));
-  }
-  .hero-chart path.fill{
-    fill:url(#growthGradient);
-    opacity:0.5;
-  }
-  .hero-inner{position:relative; z-index:2;}
-  .hero-eyebrow{margin-bottom:28px;}
-  h1.name{
-    font-family:'Fraunces',serif;
-    font-weight:600;
-    font-size:clamp(2.8rem, 8vw, 6.2rem);
-    line-height:0.98;
-    letter-spacing:-0.02em;
-    max-width:900px;
-  }
-  h1.name em{
-    font-style:italic;
-    font-weight:400;
-    color:var(--text-lo);
-  }
-  .hero-role{
-    margin-top:26px;
-    font-size:clamp(1rem,2vw,1.25rem);
-    color:var(--text-lo);
-    max-width:560px;
-    line-height:1.55;
-  }
-  .hero-role strong{color:var(--text-hi); font-weight:600;}
-
-  .ticker{
-    margin-top:64px;
-    border-top:1px solid var(--hairline);
-    border-bottom:1px solid var(--hairline);
-    overflow:hidden;
-    white-space:nowrap;
-    position:relative;
-  }
-  .ticker-track{
-    display:inline-block;
-    padding:14px 0;
-    font-family:'IBM Plex Mono',monospace;
-    font-size:0.82rem;
-    color:var(--text-lo);
-    animation:scroll-left 32s linear infinite;
-  }
-  .ticker-track span{margin-right:48px;}
-  .ticker-track span b{color:var(--green); font-weight:500;}
-  @keyframes scroll-left{
-    0%{transform:translateX(0);}
-    100%{transform:translateX(-50%);}
-  }
-
-  /* ---------- SOBRE ---------- */
-  .section{
-    padding:120px 0;
-  }
-  .section.light{
-    background:var(--paper);
-    color:var(--text-dark);
-  }
-  .section.light .eyebrow{color:var(--green-dim);}
-  .section.light .eyebrow::before{background:var(--green-dim);}
-
-  .about-grid{
-    display:grid;
-    grid-template-columns:1.1fr 0.9fr;
-    gap:64px;
-    align-items:start;
-    margin-top:40px;
-  }
-  h2.section-title{
-    font-family:'Fraunces',serif;
-    font-weight:600;
-    font-size:clamp(2rem,4vw,3rem);
-    letter-spacing:-0.01em;
-    line-height:1.08;
-    margin-bottom:8px;
-  }
-  .about-text p{
-    font-size:1.08rem;
-    line-height:1.75;
-    color:var(--text-dark-lo);
-    margin-top:22px;
-    max-width:56ch;
-  }
-  .about-text p:first-of-type{margin-top:28px;}
-  .about-photo{
-    position:relative;
-  }
-  .about-photo .frame{
-    border:1px solid var(--hairline-light);
-    padding:14px;
-    background:#fff;
-  }
-  .about-photo img{
-    width:100%;
-    display:block;
-    filter:grayscale(0.15) contrast(1.02);
-  }
-  .about-photo .caption{
-    font-family:'IBM Plex Mono',monospace;
-    font-size:0.7rem;
-    letter-spacing:0.05em;
-    color:var(--text-dark-lo);
-    margin-top:14px;
-    display:flex;
-    justify-content:space-between;
-  }
-
-  /* ---------- TIMELINE ---------- */
-  .timeline{
-    margin-top:56px;
-    position:relative;
-  }
-  .timeline::before{
-    content:'';
-    position:absolute;
-    left:96px;
-    top:6px;
-    bottom:6px;
-    width:1px;
-    background:var(--hairline);
-  }
-  .t-item{
-    display:grid;
-    grid-template-columns:96px 1fr;
-    gap:32px;
-    padding:32px 0;
-    border-top:1px solid var(--hairline);
-  }
-  .t-item:first-child{border-top:none;}
-  .t-year{
-    font-family:'IBM Plex Mono',monospace;
-    font-size:0.85rem;
-    color:var(--green);
-    padding-top:2px;
-    position:relative;
-  }
-  .t-year::before{
-    content:'';
-    position:absolute;
-    left:calc(96px - 96px - 5px + 96px);
-    top:6px;
-  }
-  .t-item .dot{
-    position:absolute;
-    left:91px;
-    width:9px;height:9px;
-    border-radius:50%;
-    background:var(--green);
-    margin-top:2px;
-    box-shadow:0 0 0 4px var(--ink);
-  }
-  .t-content h3{
-    font-family:'Fraunces',serif;
-    font-weight:600;
-    font-size:1.35rem;
-    margin-bottom:10px;
-  }
-  .t-content p{
-    color:var(--text-lo);
-    line-height:1.65;
-    max-width:60ch;
-    font-size:0.98rem;
-  }
-
-  /* ---------- CONVICTIONS ---------- */
-  .cards{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:1px;
-    background:var(--hairline-light);
-    margin-top:48px;
-    border:1px solid var(--hairline-light);
-  }
-  .card{
-    background:var(--paper);
-    padding:36px 30px;
-  }
-  .card .num{
-    font-family:'IBM Plex Mono',monospace;
-    font-size:0.75rem;
-    color:var(--green-dim);
-    margin-bottom:22px;
-    display:block;
-  }
-  .card h4{
-    font-family:'Fraunces',serif;
-    font-weight:600;
-    font-size:1.2rem;
-    margin-bottom:12px;
-  }
-  .card p{
-    font-size:0.94rem;
-    color:var(--text-dark-lo);
-    line-height:1.65;
-  }
-
-  /* ---------- SKILLS ---------- */
-  .skills-wrap{margin-top:48px;}
-  .skill-row{
-    display:flex;
-    justify-content:space-between;
-    align-items:baseline;
-    padding:22px 0;
-    border-top:1px solid var(--hairline);
-    gap:24px;
-  }
-  .skill-row:last-child{border-bottom:1px solid var(--hairline);}
-  .skill-name{
-    font-family:'Fraunces',serif;
-    font-size:1.3rem;
-    font-weight:500;
-  }
-  .skill-tag{
-    font-family:'IBM Plex Mono',monospace;
-    font-size:0.75rem;
-    color:var(--text-lo);
-    letter-spacing:0.04em;
-    text-align:right;
-    white-space:nowrap;
-  }
-
-  /* ---------- CONTACT ---------- */
-  .contact{
-    text-align:center;
-    padding:140px 0 120px;
-  }
-  .contact .eyebrow{justify-content:center;}
-  .contact h2{
-    font-family:'Fraunces',serif;
-    font-weight:600;
-    font-size:clamp(2.2rem,6vw,4rem);
-    margin:26px 0 34px;
-    line-height:1.05;
-  }
-  .contact-link{
-    display:inline-flex;
-    align-items:center;
-    gap:14px;
-    font-family:'IBM Plex Mono',monospace;
-    font-size:1.05rem;
-    color:var(--text-hi);
-    border:1px solid var(--hairline);
-    padding:18px 30px;
-    text-decoration:none;
-    transition:border-color .25s ease, transform .25s ease, background .25s ease;
-  }
-  .contact-link:hover{
-    border-color:var(--green);
-    background:rgba(57,196,143,0.06);
-    transform:translateY(-2px);
-  }
-  .contact-link svg{width:16px;height:16px; stroke:var(--green);}
-  .contact-note{
-    margin-top:28px;
-    color:var(--text-lo);
-    font-size:0.9rem;
-  }
-
-  footer{
-    padding:32px 0;
-    border-top:1px solid var(--hairline);
-    text-align:center;
-    font-family:'IBM Plex Mono',monospace;
-    font-size:0.72rem;
-    color:var(--text-lo);
-    letter-spacing:0.04em;
-  }
-
-  @media (max-width:760px){
-    .about-grid{grid-template-columns:1fr; gap:40px;}
-    .cards{grid-template-columns:1fr;}
-    .timeline::before{left:56px;}
-    .t-item{grid-template-columns:56px 1fr; gap:20px;}
-    .t-item .dot{left:51px;}
-    .section{padding:80px 0;}
-    .hero{padding:100px 0 60px;}
-  }
-
-  @media (prefers-reduced-motion: reduce){
-    .ticker-track{animation:none;}
-    html{scroll-behavior:auto;}
-  }
-
-  /* ---------- LANG TOGGLE ---------- */
-  .lang-toggle{
-    position:fixed;
-    top:24px;
-    right:24px;
-    z-index:50;
-    display:flex;
-    border:1px solid var(--hairline);
-    background:rgba(11,20,32,0.7);
-    backdrop-filter:blur(6px);
-    font-family:'IBM Plex Mono',monospace;
-    font-size:0.72rem;
-    letter-spacing:0.06em;
-  }
-  .lang-toggle button{
-    appearance:none;
-    background:none;
-    border:none;
-    color:var(--text-lo);
-    padding:9px 14px;
-    cursor:pointer;
-    letter-spacing:0.06em;
-  }
-  .lang-toggle button.active{
-    color:var(--ink);
-    background:var(--green);
-  }
-  .lang-toggle button:first-child{border-right:1px solid var(--hairline);}
-
-  .site-nav{
-    position:fixed;
-    top:24px;
-    left:24px;
-    z-index:50;
-    display:flex;
-    border:1px solid var(--hairline);
-    background:rgba(11,20,32,0.7);
-    backdrop-filter:blur(6px);
-    font-family:'IBM Plex Mono',monospace;
-    font-size:0.72rem;
-    letter-spacing:0.06em;
-  }
-  .site-nav a{
-    color:var(--text-lo);
-    text-decoration:none;
-    padding:9px 14px;
-    transition:color .2s ease;
-  }
-  .site-nav a:first-child{border-right:1px solid var(--hairline);}
-  .site-nav a:hover{color:var(--green);}
-  @media (max-width:520px){
-    .site-nav a{padding:9px 10px;}
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/joao-portrait-700.webp" type="image/webp" imagesrcset="assets/img/joao-portrait-420.webp 420w, assets/img/joao-portrait-700.webp 700w" imagesizes="(max-width: 900px) 70vw, 380px">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "João Vitor Constantino",
+  "alternateName": "João Vitor Prates Constantino",
+  "email": "mailto:joao.vitorcons08@gmail.com",
+  "nationality": "Brazil",
+  "homeLocation": {"@type": "Place", "name": "São Paulo, Brazil"},
+  "knowsLanguage": ["pt-BR", "en"],
+  "alumniOf": {"@type": "HighSchool", "name": "Fredericton Christian Academy"},
+  "knowsAbout": ["Investment Banking", "Private Equity", "Corporate Finance", "Entrepreneurship"],
+  "image": "assets/img/joao-portrait-700.jpg"
+}
+</script>
+<script>(function(r){r.classList.add('js');setTimeout(function(){if(!r.classList.contains('is-ready'))r.classList.remove('js');},2500);})(document.documentElement);</script>
 </head>
 <body>
 
-<div class="site-nav">
-  <a href="#home" class="i18n" data-pt="Home" data-en="Home">Home</a>
-  <a href="#contato" class="i18n" data-pt="Contato" data-en="Contact">Contato</a>
-</div>
+<a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
-<div class="lang-toggle">
-  <button data-lang="pt" class="active">PT</button>
-  <button data-lang="en">EN</button>
-</div>
-
-<section class="hero" id="home">
-  <svg class="hero-chart" viewBox="0 0 1080 700" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-      <linearGradient id="growthGradient" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0%" stop-color="#39c48f" stop-opacity="0.35"/>
-        <stop offset="100%" stop-color="#39c48f" stop-opacity="0"/>
-      </linearGradient>
-    </defs>
-    <path class="fill" d="M0,620 C120,600 180,560 260,540 C340,520 380,480 460,450 C540,420 580,380 660,330 C740,280 800,220 880,170 C940,130 1000,90 1080,60 L1080,700 L0,700 Z"/>
-    <path id="growthLine" class="line" d="M0,620 C120,600 180,560 260,540 C340,520 380,480 460,450 C540,420 580,380 660,330 C740,280 800,220 880,170 C940,130 1000,90 1080,60"/>
-  </svg>
-  <div class="wrap hero-inner">
-    <div class="eyebrow i18n" data-pt="18 anos · Ensino Médio · São Paulo, Brasil" data-en="High School Graduate · São Paulo, Brazil">18 anos · Ensino Médio · São Paulo, Brasil</div>
-    <h1 class="name">João Vitor<br><em>Constantino</em></h1>
-    <p class="hero-role i18n" data-pt="Estudante do 3º ano com trajetória construída em torno de uma ideia: <strong>crescimento composto</strong> — no dinheiro, no conhecimento e na experiência internacional. Rumo a uma carreira em finanças e negócios." data-en="High School Graduate passionate about finance, entrepreneurship, and <strong>long-term investing</strong>. Building my future through continuous learning, international experience, and disciplined investing.">Estudante do 3º ano com trajetória construída em torno de uma ideia: <strong>crescimento composto</strong> — no dinheiro, no conhecimento e na experiência internacional. Rumo a uma carreira em finanças e negócios.</p>
-  </div>
-  <div class="wrap ticker">
-    <div class="ticker-track lang-pt">
-      <span>MERCADO FINANCEIRO <b>▲</b></span>
-      <span>INVESTIMENTOS DE LONGO PRAZO <b>▲</b></span>
-      <span>EMPREENDEDORISMO <b>▲</b></span>
-      <span>INGLÊS AVANÇADO <b>▲</b></span>
-      <span>INTERCÂMBIO — CANADÁ <b>▲</b></span>
-      <span>RUMO A ECONOMIA 2027 <b>▲</b></span>
-      <span>MERCADO FINANCEIRO <b>▲</b></span>
-      <span>INVESTIMENTOS DE LONGO PRAZO <b>▲</b></span>
-      <span>EMPREENDEDORISMO <b>▲</b></span>
-      <span>INGLÊS AVANÇADO <b>▲</b></span>
-      <span>INTERCÂMBIO — CANADÁ <b>▲</b></span>
-      <span>RUMO A ECONOMIA 2027 <b>▲</b></span>
-    </div>
-    <div class="ticker-track lang-en" style="display:none;">
-      <span>FINANCIAL MARKETS <b>▲</b></span>
-      <span>LONG-TERM INVESTING <b>▲</b></span>
-      <span>ENTREPRENEURSHIP <b>▲</b></span>
-      <span>ADVANCED ENGLISH <b>▲</b></span>
-      <span>EXCHANGE PROGRAM — CANADA <b>▲</b></span>
-      <span>PURSUING AN ECONOMICS DEGREE IN 2027 <b>▲</b></span>
-      <span>FINANCIAL MARKETS <b>▲</b></span>
-      <span>LONG-TERM INVESTING <b>▲</b></span>
-      <span>ENTREPRENEURSHIP <b>▲</b></span>
-      <span>ADVANCED ENGLISH <b>▲</b></span>
-      <span>EXCHANGE PROGRAM — CANADA <b>▲</b></span>
-      <span>PURSUING AN ECONOMICS DEGREE IN 2027 <b>▲</b></span>
-    </div>
-  </div>
-</section>
-
-<section class="section light" id="sobre">
-  <div class="wrap">
-    <div class="eyebrow i18n" data-pt="Sobre" data-en="About">Sobre</div>
-    <div class="about-grid">
-      <div class="about-text">
-        <h2 class="section-title i18n" data-pt="Uma trajetória movida por curiosidade financeira." data-en="A journey driven by curiosity about finance.">Uma trajetória movida por curiosidade financeira.</h2>
-        <p class="i18n" data-pt="Desde cedo despertei interesse pelo mercado financeiro — estudando investimentos, ações e estratégias para construir patrimônio no longo prazo. Além de investir, tenho grande interesse em empreendedorismo: criar negócios que gerem valor real e impacto duradouro." data-en="From an early age, I became interested in the financial markets, spending my time learning about investing, stocks, and long-term wealth building. Beyond investing, I have a strong passion for entrepreneurship and enjoy thinking about how businesses can create real value and make a lasting impact.">Desde cedo despertei interesse pelo mercado financeiro — estudando investimentos, ações e estratégias para construir patrimônio no longo prazo. Além de investir, tenho grande interesse em empreendedorismo: criar negócios que gerem valor real e impacto duradouro.</p>
-        <p class="i18n" data-pt="Minha família teve papel importante nessa formação. Cresci ouvindo sobre organização financeira, responsabilidade e a importância de decisões conscientes — o que despertou minha curiosidade pelo universo das finanças e fortaleceu minha motivação para seguir carreira nessa área." data-en="My family has played an important role in shaping this interest. Growing up, I learned the importance of financial responsibility, organization, and making thoughtful decisions. Those lessons sparked my curiosity about finance and motivated me to pursue a future in business.">Minha família teve papel importante nessa formação. Cresci ouvindo sobre organização financeira, responsabilidade e a importância de decisões conscientes — o que despertou minha curiosidade pelo universo das finanças e fortaleceu minha motivação para seguir carreira nessa área.</p>
-        <p class="i18n" data-pt="Meu objetivo é unir conhecimento em finanças, investimentos e gestão para construir uma carreira sólida, alcançar independência financeira e transformar ideias em projetos de sucesso." data-en="My goal is to combine knowledge in finance, investing, and management to build a meaningful career, achieve financial independence, and turn ideas into successful projects.">Meu objetivo é unir conhecimento em finanças, investimentos e gestão para construir uma carreira sólida, alcançar independência financeira e transformar ideias em projetos de sucesso.</p>
-      </div>
-      <div class="about-photo">
-        <div class="frame">
-          <img src="joao-photo.jpeg" alt="João Vitor Constantino">
-        </div>
-        <div class="caption">
-          <span>JOÃO VITOR CONSTANTINO</span>
-          <span>2026</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="trajetoria">
-  <div class="wrap">
-    <div class="eyebrow i18n" data-pt="Trajetória" data-en="Journey">Trajetória</div>
-    <h2 class="section-title i18n" style="margin-top:24px;" data-pt="Marcos que moldaram o percurso." data-en="The milestones that shaped my path.">Marcos que moldaram o percurso.</h2>
-    <div class="timeline">
-      <div class="t-item">
-        <div class="t-year i18n" data-pt="CANADÁ" data-en="🇨🇦 CANADA">CANADÁ</div>
-        <div class="t-content">
-          <span class="dot"></span>
-          <h3 class="i18n" data-pt="Intercâmbio de 6 meses" data-en="6-Month Exchange Program">Intercâmbio de 6 meses</h3>
-          <p class="i18n" data-pt="Concluí o High School na Fredericton Christian Academy, morando 6 meses no Canadá. Aperfeiçoei meu inglês e desenvolvi independência, adaptação a novas culturas e comunicação em ambiente internacional." data-en="I completed Grade 12 at Fredericton Christian Academy while living in Canada for six months. This experience strengthened my English skills and helped me develop independence, adaptability, and confidence communicating in an international environment.">Concluí o High School na Fredericton Christian Academy, morando 6 meses no Canadá. Aperfeiçoei meu inglês e desenvolvi independência, adaptação a novas culturas e comunicação em ambiente internacional.</p>
-        </div>
-      </div>
-      <div class="t-item">
-        <div class="t-year i18n" data-pt="CERT." data-en="📜 CERT.">CERT.</div>
-        <div class="t-content">
-          <span class="dot"></span>
-          <h3 class="i18n" data-pt="Certificação de imersão em inglês" data-en="English Immersion Certificate">Certificação de imersão em inglês</h3>
-          <p class="i18n" data-pt="Conquistei certificação de proficiência ao concluir o English Immersion Program, reforçando minha capacidade de atuar em contextos globais." data-en="I earned a certificate after successfully completing an English Immersion Program, demonstrating my ability to communicate effectively in English and adapt to global environments.">Conquistei certificação de proficiência ao concluir o English Immersion Program, reforçando minha capacidade de atuar em contextos globais.</p>
-        </div>
-      </div>
-      <div class="t-item">
-        <div class="t-year i18n" data-pt="AGORA" data-en="🎓 NOW">AGORA</div>
-        <div class="t-content">
-          <span class="dot"></span>
-          <h3 class="i18n" data-pt="3º ano do Ensino Médio" data-en="High School Graduate">3º ano do Ensino Médio</h3>
-          <p class="i18n" data-pt="De volta ao Brasil, concluindo a formação básica enquanto aprofundo meus estudos em investimentos, mercado financeiro e empreendedorismo por conta própria." data-en="After graduating from Grade 12, I returned to Brazil and continue expanding my knowledge through independent study, focusing on financial markets, investing, entrepreneurship, and business.">De volta ao Brasil, concluindo a formação básica enquanto aprofundo meus estudos em investimentos, mercado financeiro e empreendedorismo por conta própria.</p>
-        </div>
-      </div>
-      <div class="t-item">
-        <div class="t-year i18n" data-pt="2027" data-en="2027">2027</div>
-        <div class="t-content">
-          <span class="dot"></span>
-          <h3 class="i18n" data-pt="Faculdade de Economia" data-en="Economics">Faculdade de Economia</h3>
-          <p class="i18n" data-pt="Início planejado de um curso superior em Economia, unindo formação acadêmica sólida ao interesse já construído em finanças e negócios." data-en="I plan to begin a Bachelor's degree in Economics in 2027, combining solid academic training with the strong interest I've already developed in finance, investing, and entrepreneurship.">Início planejado de um curso superior em Economia, unindo formação acadêmica sólida ao interesse já construído em finanças e negócios.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section light" id="convicções">
-  <div class="wrap">
-    <div class="eyebrow i18n" data-pt="Convicções" data-en="Principles">Convicções</div>
-    <h2 class="section-title i18n" style="margin-top:24px;" data-pt="O que orienta minhas decisões." data-en="The values that guide my decisions.">O que orienta minhas decisões.</h2>
-    <div class="cards">
-      <div class="card">
-        <span class="num">01</span>
-        <h4 class="i18n" data-pt="Longo prazo acima de tudo" data-en="Long-Term Thinking">Longo prazo acima de tudo</h4>
-        <p class="i18n" data-pt="Acredito em construir patrimônio de forma consistente — priorizando estratégia e paciência a ganhos rápidos." data-en="I believe that lasting wealth is built through consistency, patience, and smart decisions rather than chasing quick results.">Acredito em construir patrimônio de forma consistente — priorizando estratégia e paciência a ganhos rápidos.</p>
-      </div>
-      <div class="card">
-        <span class="num">02</span>
-        <h4 class="i18n" data-pt="Ideias que geram valor" data-en="Creating Real Value">Ideias que geram valor</h4>
-        <p class="i18n" data-pt="Empreendedorismo, para mim, é transformar ideias em projetos que causem impacto real — não apenas negócios." data-en="To me, entrepreneurship is about solving problems, creating value for people, and building businesses that make a meaningful difference.">Empreendedorismo, para mim, é transformar ideias em projetos que causem impacto real — não apenas negócios.</p>
-      </div>
-      <div class="card">
-        <span class="num">03</span>
-        <h4 class="i18n" data-pt="Contexto global" data-en="Global Perspective">Contexto global</h4>
-        <p class="i18n" data-pt="A vivência internacional me ensinou a me comunicar e me adaptar em ambientes diversos — uma base para atuar sem fronteiras." data-en="Living abroad taught me how to adapt, communicate with different cultures, and see opportunities from a broader perspective.">A vivência internacional me ensinou a me comunicar e me adaptar em ambientes diversos — uma base para atuar sem fronteiras.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="competencias">
-  <div class="wrap">
-    <div class="eyebrow i18n" data-pt="Competências" data-en="Skills">Competências</div>
-    <h2 class="section-title i18n" style="margin-top:24px;" data-pt="Onde já estou construindo base." data-en="The foundation I'm building.">Onde já estou construindo base.</h2>
-    <div class="skills-wrap">
-      <div class="skill-row">
-        <span class="skill-name i18n" data-pt="Inglês avançado" data-en="Advanced English">Inglês avançado</span>
-        <span class="skill-tag i18n" data-pt="FLUÊNCIA — IMERSÃO NO CANADÁ" data-en="ENGLISH IMMERSION & INTERNATIONAL EXPERIENCE">FLUÊNCIA — IMERSÃO NO CANADÁ</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-name i18n" data-pt="Mercado financeiro & investimentos" data-en="Financial Markets & Investing">Mercado financeiro & investimentos</span>
-        <span class="skill-tag i18n" data-pt="ESTUDO INDEPENDENTE" data-en="SELF-TAUGHT STUDY">ESTUDO INDEPENDENTE</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-name i18n" data-pt="Empreendedorismo" data-en="Entrepreneurship">Empreendedorismo</span>
-        <span class="skill-tag i18n" data-pt="GERAÇÃO DE VALOR" data-en="VALUE CREATION">GERAÇÃO DE VALOR</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-name i18n" data-pt="Adaptação intercultural" data-en="Cross-Cultural Adaptability">Adaptação intercultural</span>
-        <span class="skill-tag i18n" data-pt="VIVÊNCIA INTERNACIONAL" data-en="INTERNATIONAL EXPERIENCE">VIVÊNCIA INTERNACIONAL</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-name i18n" data-pt="Comunicação" data-en="Communication">Comunicação</span>
-        <span class="skill-tag i18n" data-pt="CONTEXTOS GLOBAIS" data-en="GLOBAL ENVIRONMENTS">CONTEXTOS GLOBAIS</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="contact" id="contato">
-  <div class="wrap">
-    <div class="eyebrow i18n" data-pt="Contato" data-en="Contact">Contato</div>
-    <h2 class="i18n" data-pt="Aberto a conversas sobre<br>finanças e oportunidades." data-en="Open to conversations about<br>finance, business, and new opportunities.">Aberto a conversas sobre<br>finanças e oportunidades.</h2>
-    <a class="contact-link" href="mailto:joao.vitorcons08@gmail.com">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg>
-      joao.vitorcons08@gmail.com
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a class="brand" href="#home" aria-label="João Vitor Constantino — home">
+      <span class="brand-mark" aria-hidden="true">JVC</span>
+      <span class="brand-name">João Vitor Constantino</span>
     </a>
-    <p class="contact-note i18n" data-pt="Resposta em até 48h." data-en="I usually reply within 48 hours.">Resposta em até 48h.</p>
-  </div>
-</section>
 
-<footer>
-  JOÃO VITOR CONSTANTINO — © 2026
+    <nav class="nav" id="site-nav" aria-label="Primary" data-i18n-attr="aria-label:nav.label">
+      <ul class="nav-list">
+        <li><a href="#home" data-nav="home" data-i18n="nav.home">Home</a></li>
+        <li><a href="#about" data-nav="about" data-i18n="nav.about">About</a></li>
+        <li><a href="#ventures" data-nav="ventures" data-i18n="nav.ventures">Ventures</a></li>
+        <li><a href="#finance" data-nav="finance" data-i18n="nav.finance">Finance</a></li>
+        <li><a href="#education" data-nav="education" data-i18n="nav.education">Education</a></li>
+        <li><a href="#global" data-nav="global" data-i18n="nav.global">Global Mindset</a></li>
+        <li><a href="#contact" data-nav="contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
+        <button type="button" data-lang="en" aria-pressed="true" lang="en" aria-label="English">EN</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-lang="pt" aria-pressed="false" lang="pt-BR" aria-label="Português">PT</button>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu" data-i18n-attr="aria-label:menu.open">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <svg class="hero-curve" viewBox="0 0 1440 800" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <path class="hero-curve-line" pathLength="1" d="M0,720 C220,712 420,690 600,650 C780,610 920,545 1060,450 C1180,368 1290,260 1440,110"/>
+    </svg>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="hero-name reveal"><span class="rule" aria-hidden="true"></span>João Vitor Constantino</p>
+        <h1 class="hero-title reveal" id="hero-title" data-i18n="hero.title">Building Beyond Borders.</h1>
+        <p class="hero-sub reveal" data-i18n="hero.sub">Finance. Entrepreneurship. Global Mindset.</p>
+        <p class="hero-desc reveal" data-i18n="hero.desc">I'm an aspiring finance professional and entrepreneur driven by curiosity, innovation, and the ambition to build meaningful businesses while exploring the world.</p>
+        <div class="hero-cta reveal">
+          <a class="btn btn-primary" href="#about" data-i18n="hero.cta1">Explore My Journey</a>
+          <a class="btn btn-ghost" href="#ventures" data-i18n="hero.cta2">Discover My Ventures</a>
+        </div>
+      </div>
+      <figure class="hero-portrait reveal">
+        <div class="portrait-frame">
+          <picture>
+            <source type="image/webp" srcset="assets/img/joao-portrait-420.webp 420w, assets/img/joao-portrait-700.webp 700w" sizes="(max-width: 900px) 70vw, 380px">
+            <img src="assets/img/joao-portrait-700.jpg" srcset="assets/img/joao-portrait-420.jpg 420w, assets/img/joao-portrait-700.jpg 700w" sizes="(max-width: 900px) 70vw, 380px" width="700" height="875" alt="Portrait of João Vitor Constantino" data-i18n-attr="alt:hero.alt" fetchpriority="high">
+          </picture>
+        </div>
+        <figcaption class="portrait-caption">
+          <span data-i18n="hero.based">Based in São Paulo, Brazil</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track" data-ticker>
+        <span data-i18n="ticker.1">Investment Banking</span><i>▲</i>
+        <span data-i18n="ticker.2">Private Equity</span><i>▲</i>
+        <span data-i18n="ticker.3">Entrepreneurship</span><i>▲</i>
+        <span data-i18n="ticker.4">Exchange Program — Canada</span><i>▲</i>
+        <span data-i18n="ticker.5">Fluent English</span><i>▲</i>
+        <span data-i18n="ticker.6">Business &amp; Finance — 2027</span><i>▲</i>
+        <span data-i18n="ticker.7">Long-term thinking</span><i>▲</i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <span class="anchor-alias" id="sobre" aria-hidden="true"></span>
+    <span class="anchor-alias" id="competencias" aria-hidden="true"></span>
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow"><span class="eyebrow-num">01</span><span data-i18n="about.eyebrow">About</span></p>
+        <h2 class="section-title" id="about-title" data-i18n="about.title">A Brazilian entrepreneur with a global outlook.</h2>
+      </header>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="lead" data-i18n="about.p1">I'm a young Brazilian entrepreneur passionate about finance, technology, business, and international experiences.</p>
+          <p data-i18n="about.p2">My six-month exchange program in Canada expanded my perspective, strengthened my communication skills, and developed my ability to adapt to different cultures and environments.</p>
+          <p data-i18n="about.p3">I believe that personal and professional growth comes from continuous learning, taking initiative, and stepping outside familiar environments.</p>
+          <p data-i18n="about.p4">My ambition is to build an international career in finance while developing businesses that solve real-world problems.</p>
+        </div>
+
+        <aside class="facts reveal" aria-label="Quick facts" data-i18n-attr="aria-label:facts.label">
+          <dl>
+            <div><dt data-i18n="facts.base">Based in</dt><dd data-i18n="facts.baseV">São Paulo, Brazil</dd></div>
+            <div><dt data-i18n="facts.exchange">Exchange</dt><dd data-i18n="facts.exchangeV">Fredericton, Canada — 6 months</dd></div>
+            <div><dt data-i18n="facts.grad">Graduated</dt><dd data-i18n="facts.gradV">High School Diploma — Fredericton Christian Academy</dd></div>
+            <div><dt data-i18n="facts.lang">Languages</dt><dd data-i18n="facts.langV">Portuguese (native) · English (fluent)</dd></div>
+            <div><dt data-i18n="facts.focus">Focus</dt><dd data-i18n="facts.focusV">Finance · Ventures · Technology</dd></div>
+            <div><dt data-i18n="facts.next">Next</dt><dd data-i18n="facts.nextV">Undergraduate studies abroad — 2027</dd></div>
+          </dl>
+        </aside>
+      </div>
+
+      <ul class="traits" aria-label="Key characteristics" data-i18n-attr="aria-label:traits.label">
+        <li class="trait reveal"><span class="trait-num">01</span><span data-i18n="traits.1">Entrepreneurial Mindset</span></li>
+        <li class="trait reveal"><span class="trait-num">02</span><span data-i18n="traits.2">Leadership &amp; Communication</span></li>
+        <li class="trait reveal"><span class="trait-num">03</span><span data-i18n="traits.3">Financial Curiosity</span></li>
+        <li class="trait reveal"><span class="trait-num">04</span><span data-i18n="traits.4">Global Perspective</span></li>
+        <li class="trait reveal"><span class="trait-num">05</span><span data-i18n="traits.5">Continuous Learning</span></li>
+        <li class="trait reveal"><span class="trait-num">06</span><span data-i18n="traits.6">Adaptability</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ VENTURES ============ -->
+  <section class="section section-navy" id="ventures" aria-labelledby="ventures-title">
+    <div class="container">
+      <header class="section-head section-head-split reveal">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-num">02</span><span data-i18n="ventures.eyebrow">My Ventures</span></p>
+          <h2 class="section-title" id="ventures-title" data-i18n="ventures.title">Three ventures in the making.</h2>
+        </div>
+        <p class="section-note" data-i18n="ventures.note">All three are early-stage products in active development. Items marked “Planned” are on the roadmap and not yet live.</p>
+      </header>
+
+      <div class="ventures">
+        <!-- INVISTO -->
+        <article class="venture venture-invisto reveal" aria-labelledby="v-invisto">
+          <div class="venture-visual" aria-hidden="true">
+            <svg viewBox="0 0 320 120" preserveAspectRatio="none" focusable="false">
+              <g class="v-grid"><line x1="0" y1="30" x2="320" y2="30"/><line x1="0" y1="60" x2="320" y2="60"/><line x1="0" y1="90" x2="320" y2="90"/></g>
+              <g class="v-bars">
+                <rect x="18" y="74" width="6" height="22"/><rect x="42" y="70" width="6" height="18"/><rect x="66" y="78" width="6" height="14"/>
+                <rect x="90" y="62" width="6" height="22"/><rect x="114" y="58" width="6" height="16"/><rect x="138" y="64" width="6" height="12"/>
+                <rect x="162" y="48" width="6" height="22"/><rect x="186" y="44" width="6" height="14"/><rect x="210" y="36" width="6" height="20"/>
+                <rect x="234" y="40" width="6" height="12"/><rect x="258" y="26" width="6" height="20"/><rect x="282" y="18" width="6" height="16"/>
+              </g>
+              <path class="v-line" d="M0,96 L21,86 L45,80 L69,86 L93,72 L117,66 L141,70 L165,58 L189,52 L213,46 L237,47 L261,36 L285,27 L320,16"/>
+            </svg>
+            <span class="venture-wordmark">INVISTO<small>Global</small></span>
+          </div>
+          <div class="venture-body">
+            <div class="venture-meta">
+              <span class="venture-cat" data-i18n="v1.cat">FinTech &amp; Financial Markets</span>
+              <span class="status"><span class="status-dot" aria-hidden="true"></span><span data-i18n="status.dev">In Development</span></span>
+            </div>
+            <h3 class="venture-name" id="v-invisto">INVISTO Global</h3>
+            <p class="venture-desc" data-i18n="v1.desc">INVISTO Global is a financial technology platform designed to make financial information more accessible. It brings together international financial news, market data, economic indicators, and investment portfolio management in a single digital experience.</p>
+            <h4 class="venture-sub" data-i18n="ventures.scope">Core scope</h4>
+            <ul class="feature-list">
+              <li data-i18n="v1.f1">International financial news</li>
+              <li data-i18n="v1.f2">Market monitoring</li>
+              <li data-i18n="v1.f3">Investment portfolio management</li>
+              <li data-i18n="v1.f4">Economic indicators</li>
+              <li data-i18n="v1.f5">Financial information accessibility</li>
+              <li data-i18n="v1.f6">International market selection</li>
+            </ul>
+            <ul class="tech" aria-label="Technologies" data-i18n-attr="aria-label:ventures.tech">
+              <li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Vercel</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- DIETHERE -->
+        <article class="venture venture-diethere reveal" aria-labelledby="v-diethere">
+          <div class="venture-visual" aria-hidden="true">
+            <svg viewBox="0 0 320 120" preserveAspectRatio="xMidYMid slice" focusable="false">
+              <g class="v-rings" transform="translate(250 60)">
+                <circle r="44" class="ring-track"/><circle r="44" class="ring ring-1" pathLength="100"/>
+                <circle r="33" class="ring-track"/><circle r="33" class="ring ring-2" pathLength="100"/>
+                <circle r="22" class="ring-track"/><circle r="22" class="ring ring-3" pathLength="100"/>
+              </g>
+              <path class="v-leaf" d="M28,96 C40,60 70,40 112,34 C108,72 82,96 40,98 Z"/>
+              <path class="v-leaf-vein" d="M34,94 C56,74 78,56 108,38"/>
+            </svg>
+            <span class="venture-wordmark">DietHere</span>
+          </div>
+          <div class="venture-body">
+            <div class="venture-meta">
+              <span class="venture-cat" data-i18n="v2.cat">HealthTech &amp; Nutrition</span>
+              <span class="status"><span class="status-dot" aria-hidden="true"></span><span data-i18n="status.dev">In Development</span></span>
+            </div>
+            <h3 class="venture-name" id="v-diethere">DietHere</h3>
+            <p class="venture-desc" data-i18n="v2.desc">DietHere is a digital nutrition platform designed to simplify personalized meal planning. Its goal is to help individuals develop healthier eating habits through technology, personalization, and the planned integration of artificial intelligence.</p>
+            <h4 class="venture-sub" data-i18n="ventures.scope">Core scope</h4>
+            <ul class="feature-list">
+              <li data-i18n="v2.f1">Personalized nutrition plans</li>
+              <li data-i18n="v2.f2">Individual health and fitness goals</li>
+              <li data-i18n="v2.f3">Calorie and macronutrient calculations</li>
+              <li data-i18n="v2.f4">Dietary personalization</li>
+              <li class="is-planned"><span data-i18n="v2.f5">AI-powered recommendations</span> <span class="tag" data-i18n="tag.planned">Planned</span></li>
+            </ul>
+            <ul class="tech" aria-label="Technologies" data-i18n-attr="aria-label:ventures.tech">
+              <li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Vercel</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- CCONECTA -->
+        <article class="venture venture-cconecta reveal" aria-labelledby="v-cconecta">
+          <div class="venture-visual" aria-hidden="true">
+            <svg viewBox="0 0 320 120" preserveAspectRatio="xMidYMid slice" focusable="false">
+              <g class="v-links">
+                <line x1="60" y1="92" x2="150" y2="62"/><line x1="150" y1="62" x2="228" y2="32"/><line x1="150" y1="62" x2="206" y2="100"/>
+                <line x1="228" y1="32" x2="286" y2="72"/><line x1="206" y1="100" x2="286" y2="72"/><line x1="60" y1="92" x2="108" y2="108"/><line x1="108" y1="108" x2="150" y2="62"/>
+              </g>
+              <g class="v-nodes">
+                <circle cx="60" cy="92" r="5"/><circle cx="108" cy="108" r="4"/><circle cx="150" cy="62" r="8" class="node-hub"/>
+                <circle cx="228" cy="32" r="5"/><circle cx="206" cy="100" r="4"/><circle cx="286" cy="72" r="6"/>
+              </g>
+            </svg>
+            <span class="venture-wordmark">CConecta</span>
+          </div>
+          <div class="venture-body">
+            <div class="venture-meta">
+              <span class="venture-cat" data-i18n="v3.cat">Marketplace &amp; Service Economy</span>
+              <span class="status"><span class="status-dot" aria-hidden="true"></span><span data-i18n="status.dev">In Development</span></span>
+            </div>
+            <h3 class="venture-name" id="v-cconecta">CConecta <span class="partner-badge" data-i18n="v3.partner">Built in partnership</span></h3>
+            <p class="venture-desc" data-i18n="v3.desc">CConecta is a service marketplace designed to connect independent professionals with customers. The platform aims to simplify service discovery, create employment opportunities, and help professionals grow their businesses through technology.</p>
+            <h4 class="venture-sub" data-i18n="ventures.scope">Core scope</h4>
+            <ul class="feature-list">
+              <li data-i18n="v3.f1">Professional discovery</li>
+              <li data-i18n="v3.f2">Service marketplace</li>
+              <li data-i18n="v3.f3">Customer and professional accounts</li>
+              <li data-i18n="v3.f4">Service booking</li>
+              <li class="is-planned"><span data-i18n="v3.f5">Digital payment infrastructure</span> <span class="tag" data-i18n="tag.planned">Planned</span></li>
+              <li data-i18n="v3.f6">New income opportunities</li>
+            </ul>
+            <ul class="tech" aria-label="Technologies" data-i18n-attr="aria-label:ventures.tech">
+              <li>React Native</li><li>Expo</li><li>TypeScript</li><li>Supabase</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINANCE ============ -->
+  <section class="section" id="finance" aria-labelledby="finance-title">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow"><span class="eyebrow-num">03</span><span data-i18n="finance.eyebrow">Finance &amp; Investment</span></p>
+        <h2 class="section-title" id="finance-title" data-i18n="finance.title">Understanding Capital. Creating Value.</h2>
+      </header>
+
+      <div class="finance-grid">
+        <div class="finance-text reveal">
+          <p class="lead" data-i18n="finance.p1">My interest in finance goes beyond personal investing. I am fascinated by how companies grow, how capital is allocated, and how strategic financial decisions can create long-term value.</p>
+          <p data-i18n="finance.p2">I am particularly interested in Investment Banking and Private Equity, with the ambition of understanding businesses, evaluating investment opportunities, and contributing to sustainable corporate growth.</p>
+        </div>
+        <figure class="finance-chart reveal">
+          <svg viewBox="0 0 520 300" focusable="false" aria-hidden="true">
+            <g class="fc-grid">
+              <line x1="30" y1="60" x2="510" y2="60"/><line x1="30" y1="127" x2="510" y2="127"/><line x1="30" y1="194" x2="510" y2="194"/>
+              <line x1="30" y1="260" x2="510" y2="260" class="fc-axis"/>
+            </g>
+            <g class="fc-bars"><rect x="51" y="226" width="18" height="34"/><rect x="93" y="220" width="18" height="40"/><rect x="135" y="222" width="18" height="38"/><rect x="177" y="208" width="18" height="52"/><rect x="219" y="202" width="18" height="58"/><rect x="261" y="205" width="18" height="55"/><rect x="303" y="190" width="18" height="70"/><rect x="345" y="182" width="18" height="78"/><rect x="387" y="176" width="18" height="84"/><rect x="429" y="164" width="18" height="96"/><rect x="471" y="150" width="18" height="110"/></g>
+            <path class="fc-area" d="M60,220 L102,213 L144,205 L186,196 L228,185 L270,172 L312,157 L354,140 L396,120 L438,96 L480,68 L480,260 L60,260 Z"/>
+            <path class="fc-value draw" d="M60,220 L102,213 L144,205 L186,196 L228,185 L270,172 L312,157 L354,140 L396,120 L438,96 L480,68"/>
+            <circle class="fc-point" cx="480" cy="68" r="4.5"/>
+            <g class="fc-legend">
+              <rect x="30" y="14" width="10" height="10" class="fc-key-bar"/><text x="48" y="23" data-i18n="finance.kCapital">Capital allocated</text>
+              <line x1="210" y1="19" x2="230" y2="19" class="fc-key-line"/><text x="238" y="23" data-i18n="finance.kValue">Value created</text>
+            </g>
+            <text x="30" y="284" class="fc-label">t₀</text>
+            <text x="510" y="284" class="fc-label" text-anchor="end">t + n</text>
+          </svg>
+          <figcaption class="fc-caption" data-i18n="finance.chart">Illustrative — how well-allocated capital can compound into long-term value.</figcaption>
+        </figure>
+      </div>
+
+      <div class="interests reveal">
+        <h3 class="interests-title" data-i18n="finance.interests">Areas of interest</h3>
+        <ol class="interest-list">
+          <li><span class="i-code">IB</span><span data-i18n="int.1">Investment Banking</span></li>
+          <li><span class="i-code">PE</span><span data-i18n="int.2">Private Equity</span></li>
+          <li><span class="i-code">CF</span><span data-i18n="int.3">Corporate Finance</span></li>
+          <li><span class="i-code">M&amp;A</span><span data-i18n="int.4">Mergers &amp; Acquisitions</span></li>
+          <li><span class="i-code">VAL</span><span data-i18n="int.5">Business Valuation</span></li>
+          <li><span class="i-code">CM</span><span data-i18n="int.6">Capital Markets</span></li>
+          <li><span class="i-code">INV</span><span data-i18n="int.7">Investment Strategies</span></li>
+          <li><span class="i-code">ENT</span><span data-i18n="int.8">Entrepreneurship</span></li>
+        </ol>
+        <p class="fine-print" data-i18n="finance.disclaimer">These are areas I study and career goals I'm working towards — not professional credentials.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section class="section section-navy" id="education" aria-labelledby="education-title">
+    <span class="anchor-alias" id="trajetoria" aria-hidden="true"></span>
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow"><span class="eyebrow-num">04</span><span data-i18n="edu.eyebrow">Education &amp; International Ambitions</span></p>
+        <h2 class="section-title" id="education-title" data-i18n="edu.title">Education Without Borders.</h2>
+      </header>
+
+      <div class="edu-grid">
+        <div class="edu-text reveal">
+          <p class="lead" data-i18n="edu.p1">I believe education should not be limited by geographical boundaries. After experiencing an international academic environment in Canada, I developed a strong ambition to pursue higher education abroad.</p>
+          <p data-i18n="edu.p2">My goal is to study Business or Finance at an internationally recognized university, combining academic excellence, multicultural experiences, and exposure to global financial markets.</p>
+        </div>
+
+        <ol class="timeline reveal">
+          <li class="tl-item">
+            <span class="tl-marker" aria-hidden="true"></span>
+            <p class="tl-when" data-i18n="edu.t1.when">Brazil</p>
+            <h3 class="tl-title" data-i18n="edu.t1.title">High School Education</h3>
+            <p class="tl-desc" data-i18n="edu.t1.desc">Completing secondary education (Ensino Médio) in São Paulo while studying finance, investing and entrepreneurship independently.</p>
+          </li>
+          <li class="tl-item">
+            <span class="tl-marker" aria-hidden="true"></span>
+            <p class="tl-when" data-i18n="edu.t2.when">Canada · 2026</p>
+            <h3 class="tl-title" data-i18n="edu.t2.title">International Exchange Program</h3>
+            <p class="tl-desc" data-i18n="edu.t2.desc">Six months in Fredericton, New Brunswick. I graduated from Fredericton Christian Academy, receiving my High School Diploma, and was also awarded merit certificates and an English Immersion Program certificate.</p>
+            <ul class="tl-tags" aria-label="Credentials received" data-i18n-attr="aria-label:edu.t2.tagsLabel">
+              <li data-i18n="edu.t2.tag1">High School Diploma</li>
+              <li data-i18n="edu.t2.tag2">Merit certificates</li>
+              <li data-i18n="edu.t2.tag3">English Immersion Certificate</li>
+            </ul>
+          </li>
+          <li class="tl-item is-future">
+            <span class="tl-marker" aria-hidden="true"></span>
+            <p class="tl-when" data-i18n="edu.t3.when">2027 · Goal</p>
+            <h3 class="tl-title" data-i18n="edu.t3.title">International Undergraduate Ambition</h3>
+            <p class="tl-desc" data-i18n="edu.t3.desc">Pursuing an undergraduate degree at an internationally recognized university abroad.</p>
+          </li>
+          <li class="tl-item is-future">
+            <span class="tl-marker" aria-hidden="true"></span>
+            <p class="tl-when" data-i18n="edu.t4.when">Intended field</p>
+            <h3 class="tl-title" data-i18n="edu.t4.title">Business &amp; Finance</h3>
+          </li>
+        </ol>
+      </div>
+
+      <div class="destinations reveal">
+        <div class="destinations-head">
+          <h3 class="interests-title" data-i18n="edu.dest.title">Study destinations under consideration</h3>
+          <p class="fine-print" data-i18n="edu.dest.note">Countries I'm currently considering for my undergraduate studies — not admissions or applications.</p>
+        </div>
+        <ul class="dest-list">
+          <li><span class="dest-code">CH</span><span class="dest-name" data-i18n="c.ch">Switzerland</span></li>
+          <li><span class="dest-code">DE</span><span class="dest-name" data-i18n="c.de">Germany</span></li>
+          <li><span class="dest-code">NL</span><span class="dest-name" data-i18n="c.nl">Netherlands</span></li>
+          <li><span class="dest-code">SE</span><span class="dest-name" data-i18n="c.se">Sweden</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GLOBAL MINDSET ============ -->
+  <section class="section" id="global" aria-labelledby="global-title">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow"><span class="eyebrow-num">05</span><span data-i18n="global.eyebrow">Global Mindset</span></p>
+        <h2 class="section-title" id="global-title" data-i18n="global.title">The World Is My Classroom.</h2>
+      </header>
+
+      <div class="global-text reveal">
+        <p class="lead" data-i18n="global.p1">Exploring the world is one of my greatest personal ambitions. I want to experience different cultures, understand global economies, learn new languages, and connect with people from diverse backgrounds.</p>
+        <p data-i18n="global.p2">For me, traveling is more than visiting new destinations. It is an opportunity to challenge perspectives, expand knowledge, and grow both personally and professionally.</p>
+        <p data-i18n="global.p3">My ambition is to develop a truly global mindset and build meaningful connections across borders.</p>
+      </div>
+
+      <figure class="world reveal">
+        <div class="world-map" data-world-map role="img" aria-label="World map: Brazil highlighted as home country, Canada as international experience, Switzerland, Germany, the Netherlands and Sweden as future academic goals, and the rest of the world as places to explore." data-i18n-attr="aria-label:global.mapLabel"></div>
+        <figcaption>
+          <ul class="legend">
+            <li><span class="key key-home" aria-hidden="true"></span><span><strong data-i18n="legend.br">Brazil</strong> <span data-i18n="legend.brV">Home country</span></span></li>
+            <li><span class="key key-ca" aria-hidden="true"></span><span><strong data-i18n="legend.ca">Canada</strong> <span data-i18n="legend.caV">International experience</span></span></li>
+            <li><span class="key key-eu" aria-hidden="true"></span><span><strong data-i18n="legend.eu">Europe</strong> <span data-i18n="legend.euV">Future academic goals</span></span></li>
+            <li><span class="key key-world" aria-hidden="true"></span><span><strong data-i18n="legend.world">Rest of the world</strong> <span data-i18n="legend.worldV">Places to explore</span></span></li>
+          </ul>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ PHILOSOPHY ============ -->
+  <section class="section section-navy philosophy" id="philosophy" data-nav-parent="global" aria-labelledby="philosophy-title">
+    <div class="container philosophy-grid">
+      <div class="philosophy-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-num">06</span><span data-i18n="philo.eyebrow">My Philosophy</span></p>
+        <h2 class="section-title" id="philosophy-title" data-i18n="philo.title">Growth Compounds.</h2>
+        <p class="philosophy-text" data-i18n="philo.text">Compound growth is not limited to money. Knowledge compounds. Experience compounds. Relationships compound. Every small improvement made consistently can create extraordinary results over time.</p>
+      </div>
+      <figure class="compound reveal" aria-hidden="true">
+        <svg viewBox="0 0 600 380" focusable="false">
+          <g class="cp-grid">
+            <line x1="30" y1="350" x2="580" y2="350"/>
+            <line x1="30" y1="30" x2="30" y2="350"/>
+          </g>
+          <path class="cp-curve draw" d="M30,340 C200,336 320,322 410,288 C480,262 540,200 580,40"/>
+          <g class="cp-points">
+            <g class="cp-point" style="--d:.9s"><circle cx="230" cy="330" r="4"/><text x="230" y="314" text-anchor="middle" data-i18n="philo.k">Knowledge</text></g>
+            <g class="cp-point" style="--d:1.3s"><circle cx="410" cy="288" r="4"/><text x="398" y="270" text-anchor="end" data-i18n="philo.e">Experience</text></g>
+            <g class="cp-point" style="--d:1.7s"><circle cx="555" cy="132" r="4"/><text x="540" y="128" text-anchor="end" data-i18n="philo.r">Relationships</text></g>
+          </g>
+          <text x="580" y="372" text-anchor="end" class="cp-axis-label" data-i18n="philo.time">time →</text>
+        </svg>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <span class="anchor-alias" id="contato" aria-hidden="true"></span>
+    <div class="container contact-inner">
+      <p class="eyebrow reveal"><span class="eyebrow-num">07</span><span data-i18n="contact.eyebrow">Contact &amp; Networking</span></p>
+      <h2 class="section-title contact-title reveal" id="contact-title" data-i18n="contact.title">Let's Build Something Meaningful.</h2>
+      <p class="contact-desc reveal" data-i18n="contact.desc">I'm always interested in connecting with people who share a passion for finance, entrepreneurship, technology, and international opportunities.</p>
+      <div class="contact-actions reveal">
+        <a class="btn btn-primary btn-email" href="mailto:joao.vitorcons08@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 5.5h17v13h-17z"/><path d="m3.5 6 8.5 6.5L20.5 6"/></svg>
+          joao.vitorcons08@gmail.com
+        </a>
+        <button class="btn btn-ghost" type="button" data-copy="joao.vitorcons08@gmail.com">
+          <span data-copy-label data-i18n="contact.copy">Copy email</span>
+        </button>
+      </div>
+      <p class="contact-note reveal" data-i18n="contact.note">I usually reply within 48 hours.</p>
+      <p class="sr-only" aria-live="polite" data-copy-status></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="manifesto">
+      <span data-i18n="footer.m1">Think globally.</span>
+      <span data-i18n="footer.m2">Build with purpose.</span>
+      <span data-i18n="footer.m3">Grow continuously.</span>
+    </p>
+    <div class="footer-bottom">
+      <span>© 2026 João Vitor Constantino</span>
+      <a href="#home" class="back-top" data-i18n="footer.top">Back to top ↑</a>
+    </div>
+  </div>
 </footer>
 
-<script>
-  const line = document.getElementById('growthLine');
-  const len = line.getTotalLength();
-  line.style.strokeDasharray = len;
-  line.style.strokeDashoffset = len;
-  requestAnimationFrame(()=>{
-    line.style.transition = 'stroke-dashoffset 2.4s cubic-bezier(.16,.84,.44,1)';
-    line.style.strokeDashoffset = 0;
-  });
-
-  function setLang(lang){
-    document.querySelectorAll('.i18n').forEach(el=>{
-      el.innerHTML = el.dataset[lang];
-    });
-    document.querySelectorAll('.ticker-track').forEach(el=>{
-      const show = el.classList.contains('lang-' + lang);
-      el.style.display = show ? 'inline-block' : 'none';
-    });
-    document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
-    document.querySelectorAll('.lang-toggle button').forEach(btn=>{
-      btn.classList.toggle('active', btn.dataset.lang === lang);
-    });
-  }
-
-  document.querySelectorAll('.lang-toggle button').forEach(btn=>{
-    btn.addEventListener('click', ()=> setLang(btn.dataset.lang));
-  });
-</script>
-
+<script src="assets/js/i18n.js" defer></script>
+<script src="assets/js/world-map.js" defer></script>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>
