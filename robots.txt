@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://joao-portfolio-seven.vercel.app/sitemap.xml

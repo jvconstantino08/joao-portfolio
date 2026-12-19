@@ -20,10 +20,10 @@ joao-photo.jpeg          original photo (kept as the source for the crops)
 
 The language choice is saved in `localStorage` (`jvc-lang`). `?lang=pt` opens the Portuguese version directly.
 
-## Pending: final domain
+## Domain
 
-When the final domain is set, fill in the commented block in the `<head>` of `index.html`
-(canonical, hreflang EN/PT, absolute `og:image` / `twitter:image`, `og:url`).
+Current domain: https://joao-portfolio-seven.vercel.app — if it changes, update the canonical,
+hreflang, og:url, og:image and twitter:image tags in `index.html`, plus `robots.txt` and `sitemap.xml`.
 
 ## Local preview
 
