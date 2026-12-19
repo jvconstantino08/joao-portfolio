@@ -66,6 +66,10 @@ window.I18N_PT = {
   'traits.5': 'Aprendizado contínuo',
   'traits.6': 'Adaptabilidade',
 
+  'award.kicker': 'Aula de leadership · Prêmio',
+  'award.title': 'O prêmio “Human Drift Zone”',
+  'award.text': 'Um prêmio bem-humorado da minha aula de leadership, dado ao aluno que leva energia e entusiasmo para qualquer ambiente — passeios da escola, atividades em aula ou só andando pelo corredor: “LET’S GO!”',
+
   'ventures.eyebrow': 'Minhas startups',
   'ventures.title': 'Três negócios em construção.',
   'ventures.note': 'Os três são produtos em estágio inicial e em desenvolvimento ativo. Itens marcados como “Planejado” estão no roadmap e ainda não estão disponíveis.',

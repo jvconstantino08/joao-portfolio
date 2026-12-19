@@ -459,6 +459,29 @@ button { font: inherit; color: inherit; }
 .trait:hover { background: rgba(91, 140, 255, 0.04); }
 .trait-num { font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent); font-weight: 400; }
 
+.award {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(28px, 5vw, 72px);
+  align-items: center;
+  margin: clamp(48px, 6vw, 80px) 0 0;
+  padding: clamp(28px, 4vw, 48px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.award-quote {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4.4vw, 3.6rem);
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  color: var(--text);
+}
+.award-quote em { font-style: italic; color: var(--accent-2); }
+.award-kicker { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-2); }
+.award-title { margin-top: 8px; font-size: 1.25rem; font-weight: 500; letter-spacing: -0.01em; }
+.award-text { margin-top: 10px; color: var(--text-2); font-size: 0.9688rem; }
+.award-line { margin-top: 14px; font-family: var(--font-display); font-style: italic; font-size: 1.125rem; color: var(--text); }
+
 /* ----------------------------------------------------------- ventures */
 .ventures {
   display: grid;
@@ -957,7 +980,7 @@ button { font: inherit; color: inherit; }
   .global-text { grid-template-columns: 1fr; }
   .global-text .lead { grid-row: auto; }
   .section-head-split { grid-template-columns: 1fr; gap: 20px; }
-  .about-grid, .finance-grid, .edu-grid, .destinations, .philosophy-grid { grid-template-columns: 1fr; }
+  .about-grid, .finance-grid, .edu-grid, .destinations, .philosophy-grid, .award { grid-template-columns: 1fr; }
   .traits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .interest-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .interest-list li:not(:nth-child(4n + 1)) { padding-left: 0; border-left: 0; }
