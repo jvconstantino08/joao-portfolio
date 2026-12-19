@@ -118,10 +118,9 @@
     var eu = [
       project(8.5, 47.4),                 // Switzerland (Zürich)
       project(13.4, 52.5),                // Germany (Berlin)
-      project(4.9, 52.4),                 // Netherlands (Amsterdam)
-      project(18.1, 59.3)                 // Sweden (Stockholm)
+      project(-3.7, 40.4)                 // Spain (Madrid)
     ];
-    var euCenter = project(11, 52);
+    var euCenter = project(5, 47);
 
     // Routes: lived (solid) and planned (dashed)
     el('path', {
